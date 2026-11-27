@@ -35,10 +35,14 @@
 </div>
 </details>
 <details>
-<summary>Others</summary>
+<summary>Routes</summary>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
-  <img width="48%" src="#" />
-  <img width="48%" alt="#" src="#" />
+ <img width="784" height="693" alt="image" src="https://github.com/user-attachments/assets/4542ae24-6a6e-4c74-8c55-727bb396100d" />
+  <img width="753" height="697" alt="image" src="https://github.com/user-attachments/assets/64444e7c-a3e8-4e29-bdbb-28376fe39aae" />
+  <summary>Others</summary>
+  <img width="751" height="566" alt="image" src="https://github.com/user-attachments/assets/2a75e50d-82c0-40ab-8a84-0d52423257ea" />
+<img width="772" height="585" alt="image" src="https://github.com/user-attachments/assets/75a5757a-12fb-404c-9008-5901f1892e7b" />
+
   <img width="48%" alt="#" src="#" />
   <img width="48%" alt="#" src="#" />
   <img width="48%" alt="#" src="#" />

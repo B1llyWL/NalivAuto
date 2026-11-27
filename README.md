@@ -26,12 +26,12 @@
 <details>
 <summary>Broadcast</summary>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
-  <img width="48%" src="#" />
-  <img width="48%" alt="#" src="#" />
-  <img width="48%" alt="#" src="#" />
-  <img width="48%" alt="#" src="#" />
-  <img width="48%" alt="#" src="#" />
-  <img width="48%" alt="#"  src="#" />
+  <img width="782" height="699" alt="image" src="https://github.com/user-attachments/assets/7fc7cfa5-bbae-4cf7-92a5-710fe3e320d0" />
+<img width="758" height="655" alt="image" src="https://github.com/user-attachments/assets/abe5f4c4-3c3a-47eb-8df3-02cab26cd187" />
+</div> </details>
+<details>
+<summary>Tasks</summary>
+<img width="802" height="700" alt="image" src="https://github.com/user-attachments/assets/58dcd1d1-c082-4501-a9f4-4ca4a178d687" />
 </div>
 </details>
 <details>
@@ -39,14 +39,24 @@
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
  <img width="784" height="693" alt="image" src="https://github.com/user-attachments/assets/4542ae24-6a6e-4c74-8c55-727bb396100d" />
   <img width="753" height="697" alt="image" src="https://github.com/user-attachments/assets/64444e7c-a3e8-4e29-bdbb-28376fe39aae" />
-  <summary>Others</summary>
+  <img width="788" height="584" alt="image" src="https://github.com/user-attachments/assets/fa2120f9-22e3-4e17-8de2-154ac48c4ac9" />
+  </div>
+  </details>
+  <details>
+<summary>Others</summary>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
   <img width="751" height="566" alt="image" src="https://github.com/user-attachments/assets/2a75e50d-82c0-40ab-8a84-0d52423257ea" />
 <img width="772" height="585" alt="image" src="https://github.com/user-attachments/assets/75a5757a-12fb-404c-9008-5901f1892e7b" />
-
-  <img width="48%" alt="#" src="#" />
-  <img width="48%" alt="#" src="#" />
-  <img width="48%" alt="#" src="#" />
-  <img width="48%" alt="#"  src="#" />
+<img width="767" height="340" alt="image" src="https://github.com/user-attachments/assets/a2f7798d-6c78-405d-bfff-23ebb44bd305" />
+</div>  </details>
+    <details>
+    <summary>Bot</summary>
+    <img width="643" height="169" alt="image" src="https://github.com/user-attachments/assets/bd25acb3-fa60-46bf-955d-efd3f3fd6e83" />
+    <img width="730" height="656" alt="image" src="https://github.com/user-attachments/assets/d41b88ca-0dc1-471d-8317-7bc6aa580200" />
+<img width="632" height="720" alt="image" src="https://github.com/user-attachments/assets/5806aa9c-7f05-4e16-bd73-6db9a5ed61b1" />
+<img width="686" height="663" alt="image" src="https://github.com/user-attachments/assets/c1d3e7ec-451a-4a18-843b-6e1bc646d92a" />
+<img width="694" height="815" alt="image" src="https://github.com/user-attachments/assets/e2b03342-665f-4952-a513-5d7660836e09" />
+<img width="607" height="748" alt="image" src="https://github.com/user-attachments/assets/d16ae116-a6fa-4114-872e-5e1ff57ec0fb" />
 </div>
 </details>
 
